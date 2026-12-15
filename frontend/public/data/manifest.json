@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generated_at": "2026-10-18T23:25:44.982625+00:00",
-  "count": 3632,
+  "generated_at": "2026-12-15T01:20:02.875019+00:00",
+  "count": 3510,
   "dims": 384,
   "files": {
-    "cards": "cards.0ed496de8dbd.json",
-    "engine": "engine.94d19dd9d98b.bin",
-    "shelves": "shelves.382ab98972eb.json"
+    "cards": "cards.6a0ab9cf91cc.json",
+    "engine": "engine.9c5be7267f92.bin",
+    "shelves": "shelves.22cf798b9773.json"
   },
   "bytes": {
     "cards": {
-      "raw": 5646124,
-      "gzip": 1718169
+      "raw": 5539013,
+      "gzip": 1681964
     },
     "engine": {
-      "raw": 1409216,
-      "gzip": 1092667
+      "raw": 1361880,
+      "gzip": 1056194
     },
     "shelves": {
-      "raw": 45573,
-      "gzip": 12263
+      "raw": 43796,
+      "gzip": 11796
     }
   }
 }
